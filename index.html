@@ -244,6 +244,25 @@
         .btn:hover{
             background: #3730a3;
         }  
+        .c19{
+            /* opacity: 0; */
+            position: relative;
+        }
+        .c19::after{
+            content: "⚠️ -- Work in Progress     -- ⚠️";
+            position: absolute;
+            height: 100%;
+            width: 100%;
+            display: flex;align-items: center;justify-content: center;
+            /* translate: 50%; */
+            color: white;
+            background: rgba(0, 0, 0, 0.711);
+            /* translate: 40% 45%; */
+            /* font-size: 40px; */
+        }
+        .c19:hover .top{
+            background-position: 0 0, 15px 15px;
+        }
     </style>
 </head>
 <body>
@@ -518,6 +537,15 @@
                     <p>A pricing table with Basic, Pro and Business plans, a Monthly/Yearly toggle built with radio inputs and the :has() selector, and a highlighted Most Popular card.</p>
                     <div class="tags"><span>HTML</span><span>CSS</span></div>
                     <a class="btn" href="assets/pricing-table.html">View</a>
+                </div>
+            </div>
+            <div class="card c19">
+                <div class="top" style="background-color: var(--marigold);">
+                    <div class="mirrr"><i class="fas fa- fa-2x" style="color: var(--ink);"></i></div>
+                </div>
+                <div class="bottom">
+                    <div class="num">20</div>
+                    <a class="btn" href="assets/">View</a>
                 </div>
             </div>
             <!-- jg -->
